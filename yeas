@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year Yasemina ✨</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #2b1055, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.gift {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(145deg, #6b3fa0, #3c1a5b);
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+    transition: transform 0.3s;
+}
+
+.gift:hover {
+    transform: scale(1.05);
+}
+
+.gift::before, .gift::after {
+    content: '';
+    position: absolute;
+    background: gold;
+}
+
+.gift::before {
+    width: 100%;
+    height: 15px;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+.gift::after {
+    width: 15px;
+    height: 100%;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.harry {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.message {
+    display: none;
+    margin-top: 30px;
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 420px;
+    line-height: 1.9;
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.signature {
+    margin-top: 20px;
+    font-weight: bold;
+    color: gold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Happy New Year Yasemina ✨</h1>
+
+    <div class="gift" onclick="openGift()"></div>
+    <div class="harry">🎁 Magic Gift – Hogwarts Style</div>
+
+    <div class="message" id="msg">
+        <p>
+        الئ فلفولة <br><br>
+        بهاي السنة الجديد 2026 راح يكتمل كلبي بوجودج وياي وبحياتي
+        بهاي السنة راح يكتمل حبي واكون اسرة وياج
+        بهاي السنه راح يكون الفرح والامل والقوه بوجودج بقربي
+        <br><br>
+        حبيتج البارحة ب2025 واحبج اليوم ب 2026
+        وراح احبج باجر وبكل السنين الجاية
+        <br><br>
+        اني الج ووياج كل سنه وكل يوم وكل ساعة
+        وكل دقيقة وكل لحظه
+        <br><br>
+        احبج
+        </p>
+
+        <div class="signature">
+            ابو علاوي وحرير ❤️
+        </div>
+    </div>
+</div>
+
+<script>
+function openGift() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
